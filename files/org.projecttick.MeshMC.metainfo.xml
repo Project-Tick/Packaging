@@ -2,26 +2,24 @@
 <!-- Copyright (C) 2026 Project Tick -->
 <component type="desktop">
   <id>org.projecttick.MeshMC</id>
-  <name>MeshMC</name>
-  <summary>Custom Minecraft Launcher to easily manage multiple Minecraft installations at once</summary>
+  <name>MeshMC Qt</name>
+  <summary>Manage and play Minecraft instances</summary>
   <developer id="org.projecttick">
     <name>Project Tick</name>
   </developer>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>Apache-2.0 AND MS-PL</project_license>
   <description>
-    <p>MeshMC is a custom launcher for Minecraft that focuses on predictability, long term stability and simplicity. With MMCO Plugin system.</p>
+    <p>MeshMC Qt is a custom launcher for Minecraft that focuses on predictability, long term stability and simplicity.</p>
+    <p>This application is the Qt variant of MeshMC. A GTK variant is also available.</p>
     <p>Features:</p>
     <ul>
       <li>Easily install game modifications, such as Fabric, Forge, NeoForge and Quilt</li>
       <li>Easily install and update modpacks from the MeshMC</li>
       <li>Control your Java settings</li>
-      <li>Ability to install MMCO plugin from outside</li>
-      <li>Ability to use proprietary plugins signed with MMCS.</li>
       <li>Manage worlds and resource packs from the launcher</li>
       <li>See logs and other details easily through a dashboard</li>
       <li>Kill Minecraft in case of a crash/freeze</li>
-      <li>Ability to disable MMCO plugins you don't want.</li>
       <li>Isolate Minecraft instances to keep everything clean</li>
       <li>Install and update mods directly from the launcher</li>
       <li>Customize the launcher with themes, and more</li>
